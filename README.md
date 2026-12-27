@@ -1,6 +1,6 @@
 # Wist
 
-**Save the reels worth replaying.**
+**Save The Reels Worth Replaying.**
 
 Wist is a minimal Instagram Reel downloader built with Node.js, Express and yt-dlp. It lets users retrieve downloadable MP4 videos from supported public Instagram Reel URLs.
 
