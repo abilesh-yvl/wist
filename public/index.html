@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0e">
+  <meta name="description" content="Save Instagram videos from an account you own or manage.">
+  <title>Wist — Save the moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <nav class="nav wrap">
+    <a class="brand" href="#"><span class="brand-mark"><span></span><span></span><span></span></span>wist</a>
+    <div class="nav-right"><span class="secure"><i></i> Private by design</span><a class="github-link" href="https://developers.facebook.com/docs/instagram-platform/" target="_blank" rel="noreferrer">API docs <span>↗</span></a></div>
+  </nav>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span class="spark">✳</span> YOUR CLIPS, YOUR LIBRARY</div>
+      <h1>Keep the moments<br><em>worth replaying.</em></h1>
+      <p class="hero-copy">A clean, simple way to save videos from an Instagram account you own or manage.</p>
+      <div class="download-panel">
+        <label for="reelUrl">INSTAGRAM REEL LINK</label>
+        <div class="input-row">
+          <div class="url-field"><span class="link-icon">↗</span><input id="reelUrl" type="url" placeholder="https://www.instagram.com/reel/..." autocomplete="url"></div>
+          <button id="resolveBtn" class="primary-btn"><span>Find video</span><b>→</b></button>
+        </div>
+        <div class="panel-foot"><span><i class="lock">⌑</i> Links are processed on your server</span><span>MP4 · Original quality when available</span></div>
+      </div>
+      <div id="result" class="result hidden" aria-live="polite">
+        <div id="preview" class="preview"><div class="play">▶</div></div>
+        <div class="result-info"><div class="result-tag">VIDEO FOUND</div><h3 id="caption">Your Instagram video</h3><p>Ready to save to your device.</p><button id="downloadBtn" class="download-btn">↓ &nbsp; Download MP4</button></div>
+      </div>
+      <div id="message" class="message hidden" role="status"></div>
+    </section>
+    <section class="how">
+      <div class="section-heading"><span>MADE TO BE SIMPLE</span><h2>Three steps. That's it.</h2></div>
+      <div class="steps">
+        <article><div class="step-no">01</div><div class="step-icon">⌁</div><h3>Copy the link</h3><p>Open a Reel from an Instagram account you own or manage and copy its link.</p></article>
+        <article><div class="step-no">02</div><div class="step-icon">⌕</div><h3>Paste it here</h3><p>Wist checks the link against media available to your connected account.</p></article>
+        <article><div class="step-no">03</div><div class="step-icon">↓</div><h3>Save your video</h3><p>Download the available video file directly to your device.</p></article>
+      </div>
+    </section>
+    <footer><a class="brand footer-brand" href="#"><span class="brand-mark"><span></span><span></span><span></span></span>wist</a><p>For content you own or have permission to save.</p><span class="footer-note">NOT AFFILIATED WITH INSTAGRAM</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
