@@ -14,7 +14,7 @@ const YTDLP = process.env.YTDLP_PATH ||
 
 const MAX_FILE_BYTES = 200 * 1024 * 1024;
 const RATE_WINDOW_MS = 60 * 1000;
-const MAX_ACTIVE_DOWNLOADS = 2;
+const MAX_ACTIVE_DOWNLOADS = 5;
 const MAX_DOWNLOADS_PER_IP = 1;
 
 app.set("trust proxy", 1);
